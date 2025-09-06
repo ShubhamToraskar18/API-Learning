@@ -1,0 +1,19 @@
+{
+  "name": "api_learning",
+  "version": "1.0.0",
+  "description": "API Learning",
+  "keywords": [
+    "api"
+  ],
+  "license": "ISC",
+  "author": "Shubham",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
